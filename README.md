@@ -40,7 +40,7 @@ Stock Market Analysis application built using **Flutter**, **REST APIs**, and re
 
 ---
 
-## 🌱 Currently Learning
+##  Current Focus on 
 
 - Cloud Computing (AWS)
 - Data Structures & Algorithms

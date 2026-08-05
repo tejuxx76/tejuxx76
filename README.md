@@ -52,7 +52,8 @@ Stock Market Analysis application built using **Flutter**, **REST APIs**, and re
 
 ## 📫 Connect with Me
 
-📧 **Email:** tejasbait7@gmail.com
+📧 **Email:**       
+tejasbait7@gmail.com
 
 💼 **LinkedIn:**  
 https://www.linkedin.com/in/tejas-bait-527503281

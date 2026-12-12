@@ -1,62 +1,95 @@
 # Hi 👋, I'm Tejas Ravindra Bait
 
 ### 🎓 M.Sc. Information Technology Student at D.G. Ruparel College, Mumbai
+### 🏫 B.Sc. Information Technology Graduate, St. Xavier's College (Autonomous), Mumbai
 
-💻 Aspiring **Software Developer** with a strong interest in **Backend** and **Full Stack Development**.
+💻 Aspiring **Software Developer** focused on **Flutter**, **Full-Stack** and **Backend Development**.
 
-I enjoy building scalable web and mobile applications, learning modern technologies, and solving real-world problems through software. I have hands-on experience in **Flutter**, **Java**, **PHP**, **React.js**, **REST APIs**, and **Database Management** through academic projects and a professional internship.
+I enjoy building web and mobile applications, learning modern technologies, and solving real-world problems through software. I have hands-on experience in **Flutter**, **React.js**, **Node.js**, **PHP**, **Java**, **REST APIs** and **databases** through a professional internship, team projects and a published research paper.
+
+🔎 **Open to internships and entry-level roles** in Software Development, Full-Stack and Flutter.
+
+---
+
+## 💼 Experience
+
+**Flutter Developer Intern | Visanka Technology** (April 2025 – May 2025)
+- Built responsive Flutter/Dart screens and reusable UI components.
+- Integrated RESTful APIs with PHP and MySQL backends.
+- Migrated Firebase authentication to a custom backend-driven login system.
+- Applied MVC and clean-coding practices using Git and VS Code.
 
 ---
 
 ## 🚀 Tech Stack
 
 ### 👨‍💻 Languages
-Java • Python • PHP • JavaScript • C • C++ • R
+Python • Java • JavaScript • Dart • PHP • C • C++ • R • SQL • Motoko
 
-### 🌐 Development
-Flutter • React.js • HTML • CSS • Bootstrap • jQuery • ASP.NET • Spring Boot
+### 🌐 Frameworks & Libraries
+Flutter • React.js • Node.js • Express.js • Spring Boot • Bootstrap • jQuery • HTML5 • CSS3
 
 ### 🗄️ Databases
-MySQL • MariaDB • MongoDB
+MySQL • MariaDB • PostgreSQL • MS SQL Server • MongoDB
+
+### ⛓️ Blockchain
+Solidity • Smart Contracts • Web3 • Internet Computer (dfx)
+
+### 📊 AI & Data
+Machine Learning • Pandas • NumPy • Matplotlib • Power BI • Google Colab
 
 ### 🛠️ Tools
-Git • GitHub • VS Code • Postman • XAMPP • Power BI • Google Colab
+Git • GitHub • VS Code • Postman • XAMPP
 
 ---
 
 ## 📌 Featured Projects
 
+### 🔐 Certi-Nexa — Blockchain Certificate Verification
+Final-year group project: a certificate issuance and verification platform that prevents fake certificates.
+- **Tech stack:** React.js, Node.js, Express.js, MongoDB, Solidity (Ethereum smart contracts)
+- Full certificate details are stored in MongoDB, while a SHA-256 hash and a digital signature are stored on the blockchain, so any change to a certificate is detected.
+- **My role:** I built the complete React.js frontend, with four role-based dashboards (Admin, Institution, Student, HR Verifier), and helped with API integration and testing.
+
 ### 🎓 Smart Campus ERP
-School & College Management System developed using **Flutter**, **PHP**, and **MySQL** with role-based access, attendance, results, fee management, and timetable modules.
-
-### 🎬 Cinebook
-Microservices-based Movie Ticket Booking System built with **Java Spring Boot**, **Spring Security**, **JWT**, **RabbitMQ**, **MariaDB**, and **MongoDB**.
-
-### 🔐 Certi-Nexa
-Blockchain-based Certificate Verification System for secure and tamper-proof digital certificate validation.
+School & College Management System developed using **Flutter**, **PHP** and **MySQL**, with role-based access, REST APIs, and modules for attendance, timetable, results, fee management and notifications.
 
 ### 📈 WealthWave
-Stock Market Analysis application built using **Flutter**, **REST APIs**, and real-time financial data.
+Stock Market Analysis application built using **Flutter**, **REST APIs** and real-time financial data.
 
 ---
 
-##  Current Focus on 
+## 📄 Research Publication
+
+**Artificial Intelligence and Machine Learning for Intelligent Phishing Website Detection – A Comprehensive Analysis and Future Research Directions**
+International Journal of Scientific Research in Engineering and Management (IJSREM) | September 2026 | Paper ID: IJSREM67468
+
+---
+
+## 🏅 Certifications
+
+- AWS Cloud Practitioner Essentials
+- The Complete Full-Stack Web Development Bootcamp (MERN)
+- 100 Days of Code: The Complete Python Pro Bootcamp
+- SQL for Data & Business Analytics
+- Microsoft Power BI
+- AI Tools Workshop
+
+---
+
+## 🎯 Currently Focusing On
 
 - Cloud Computing (AWS)
 - Data Structures & Algorithms
 - System Design
 - Backend Development
-- Soft Computing Techniques 
 
 ---
 
 ## 📫 Connect with Me
 
-📧 **Email:**       
-tejasbait7@gmail.com
+📧 **Email:** [tejasbait7@gmail.com](mailto:tejasbait7@gmail.com)
 
-💼 **LinkedIn:**  
-https://www.linkedin.com/in/tejas-bait-527503281
+💼 **LinkedIn:** [linkedin.com/in/tejasbait-527503281](https://www.linkedin.com/in/tejasbait-527503281)
 
-🐙 **GitHub:**  
-https://github.com/tejuxx76
+🐙 **GitHub:** [github.com/tejuxx76](https://github.com/tejuxx76)
